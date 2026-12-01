@@ -1,0 +1,76 @@
+html, body { margin: 0; padding: 0; background: #20242a; height: 100%; overflow: hidden; }
+#frame { position: relative; width: 1280px; height: 800px; margin: 0 auto; top: 50%; transform: translateY(-50%); }
+#sea { display: block; width: 1280px; height: 800px; }
+
+#hud {
+  position: absolute; top: 14px; left: 14px; width: 178px;
+  background: rgba(24, 18, 10, 0.82); color: #f0e2bc;
+  border: 2px solid #8a6d3b; border-radius: 8px; padding: 10px 12px;
+  font-family: Georgia, 'Times New Roman', serif; font-size: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+}
+#brand { font-size: 19px; letter-spacing: 3px; color: #ffd968; text-align: center; margin-bottom: 6px; }
+#hud .row { display: flex; justify-content: space-between; margin: 2px 0; }
+#hud .row b { color: #fff3d6; }
+.barlabel { margin-top: 6px; font-size: 12px; color: #cbb27a; }
+.bar { height: 10px; background: #3a2c17; border: 1px solid #8a6d3b; border-radius: 5px; overflow: hidden; }
+#h-hull { height: 100%; width: 100%; background: linear-gradient(90deg, #7fb069, #a7c957); }
+#cargo-list { margin-top: 7px; font-size: 12.5px; color: #d9c48d; min-height: 16px; line-height: 1.45; }
+
+#windbox {
+  position: absolute; top: 14px; right: 238px; width: 104px; text-align: center;
+  background: rgba(24, 18, 10, 0.82); border: 2px solid #8a6d3b; border-radius: 8px;
+  padding: 6px 0 4px; color: #f0e2bc; font-family: Georgia, serif;
+}
+#wind-text { font-size: 13px; margin-top: 2px; }
+
+#minimap {
+  position: absolute; top: 14px; right: 14px;
+  border: 2px solid #8a6d3b; border-radius: 8px; background: #e8d9ae;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+}
+
+#toast {
+  position: absolute; left: 50%; bottom: 64px; transform: translateX(-50%);
+  max-width: 760px; text-align: center; pointer-events: none;
+  font-family: Georgia, serif; font-size: 19px; color: #fff3d6;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.8); opacity: 0; transition: opacity 0.4s;
+}
+#hint {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+  font-family: Georgia, serif; font-size: 13.5px; color: rgba(255, 243, 214, 0.85);
+  text-shadow: 0 1px 4px rgba(0,0,0,0.9); white-space: nowrap;
+}
+
+#trade {
+  position: absolute; top: 90px; left: 50%; transform: translateX(-50%);
+  width: 620px; background: #f3e5bd; color: #2e2110;
+  border: 3px solid #8a6d3b; border-radius: 10px; padding: 18px 22px 16px;
+  font-family: Georgia, serif; box-shadow: 0 18px 50px rgba(0,0,0,0.6);
+}
+#trade.hidden, #banner.hidden { display: none; }
+#trade h2 { margin: 0 0 2px; font-size: 26px; letter-spacing: 1px; }
+#port-blurb { font-style: italic; color: #6b5322; font-size: 14px; }
+#trade-gold { margin-top: 6px; font-weight: bold; font-size: 15px; }
+#goods { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14.5px; }
+#goods th, #goods td { padding: 5px 6px; border-bottom: 1px solid #c9ae72; text-align: left; }
+#goods th { color: #6b5322; font-size: 12.5px; text-transform: uppercase; letter-spacing: 1px; }
+#goods td.num, #goods th.num { text-align: right; }
+#goods button, #trade-actions button, #leave {
+  font-family: Georgia, serif; font-size: 13.5px; cursor: pointer;
+  background: #8a6d3b; color: #fff7e0; border: 1px solid #5d4825; border-radius: 5px;
+  padding: 3px 10px; margin-left: 5px;
+}
+#goods button:hover, #trade-actions button:hover, #leave:hover { background: #a5834a; }
+#goods button:disabled { opacity: 0.4; cursor: default; }
+#trade-actions { margin-top: 12px; font-size: 14.5px; line-height: 2; }
+#leave { display: block; margin: 14px auto 2px; font-size: 15px; padding: 6px 22px; }
+
+#banner {
+  position: absolute; top: 300px; left: 50%; transform: translateX(-50%);
+  width: 640px; text-align: center; padding: 26px 30px;
+  background: rgba(24, 18, 10, 0.9); color: #ffd968; border: 3px solid #8a6d3b; border-radius: 12px;
+  font-family: Georgia, serif; font-size: 25px; line-height: 1.5;
+  box-shadow: 0 18px 50px rgba(0,0,0,0.65);
+}
+#banner small { display: block; font-size: 16px; color: #f0e2bc; margin-top: 8px; }

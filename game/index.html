@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saltwind — A Pirate's Ledger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="frame">
+  <canvas id="sea" width="1280" height="800"></canvas>
+
+  <div id="hud">
+    <div id="brand">SALTWIND</div>
+    <div class="row"><span>Doubloons</span><b id="h-gold">0</b></div>
+    <div class="row"><span>Crew</span><b id="h-crew">0</b></div>
+    <div class="row"><span>Cannons</span><b id="h-guns">0</b></div>
+    <div class="row"><span>Hold</span><b id="h-hold">0</b></div>
+    <div class="row"><span>Sails</span><b id="h-sails">—</b></div>
+    <div class="row"><span>Speed</span><b id="h-speed">0 kn</b></div>
+    <div class="barlabel">Hull</div>
+    <div class="bar"><div id="h-hull"></div></div>
+    <div id="cargo-list"></div>
+  </div>
+
+  <div id="windbox">
+    <canvas id="compass" width="92" height="92"></canvas>
+    <div id="wind-text">—</div>
+  </div>
+
+  <canvas id="minimap" width="212" height="162"></canvas>
+
+  <div id="toast"></div>
+  <div id="hint">A/D helm &nbsp;·&nbsp; W/S sails &nbsp;·&nbsp; hold mouse to lay the guns, release to fire &nbsp;·&nbsp; E to trade at a port</div>
+
+  <div id="trade" class="hidden">
+    <div id="trade-head">
+      <h2 id="port-name">Port</h2>
+      <div id="port-blurb"></div>
+      <div id="trade-gold"></div>
+    </div>
+    <table id="goods"></table>
+    <div id="trade-actions"></div>
+    <button id="leave">Back to sea</button>
+  </div>
+
+  <div id="banner" class="hidden"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
